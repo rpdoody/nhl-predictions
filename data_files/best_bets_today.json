@@ -1,16 +1,16 @@
 {
   "meta": {
     "sport": "MLB",
-    "generated_at": "2026-08-23T13:58:50.698985+00:00",
+    "generated_at": "2026-08-24T14:38:19.347554+00:00",
     "model_version": "1.0.0",
     "season": "2026",
     "status": "pipeline_pending",
     "tier_definition": "edge-v1",
     "lookahead_days": 0,
-    "source_commit": "926b940ed79f1af20396b1d704060e89aa7b5970",
+    "source_commit": "da0078f5aaa521ce01e9211f846076b557a261b9",
     "total_bets": 0,
     "notes": "Canonical pick snapshot not found — daily pipeline may not have run yet",
-    "target_date": "2026-08-23",
+    "target_date": "2026-08-24",
     "picks_count": 0
   },
   "bets": []
